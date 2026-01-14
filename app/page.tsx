@@ -3,14 +3,16 @@ import { AlertDialog, AlertDialogContent,  AlertDialogFooter, AlertDialogHeader,
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button"
 import { Card, CardContent} from "@/components/ui/card"
-import { Dialog, DialogHeader } from "@/components/ui/dialog";
+
 import { Input } from "@/components/ui/input"
 import { AlertDialogAction, AlertDialogCancel, AlertDialogTrigger } from "@radix-ui/react-alert-dialog";
-import { DialogContent, DialogTitle, DialogTrigger } from "@radix-ui/react-dialog";
+
 import { Separator } from "@radix-ui/react-separator"
 
 
-import {   Plus, List, Check,ArrowDownRight,SquarePen, Trash, ListCheck,Sigma } from 'lucide-react';
+import {   Plus, List, Check,ArrowDownRight, Trash, ListCheck,Sigma } from 'lucide-react';
+
+import Editar from "../components/edit"
 
 
 
@@ -42,21 +44,9 @@ const Home = () =>{
                 <div className="w-2 h-full bg-green-300 "></div>
                 <p className="flex-1 px-2">estudar react</p>
                 <div className="flex items-center gap-2">
-                  <Dialog>
-                  <DialogTrigger asChild>
-                    <SquarePen size={16} className="cursor-pointer">
-                      </SquarePen>
-                      </DialogTrigger>
-                  <DialogContent>
-                    <DialogHeader>
-                      <DialogTitle>Editar tarefa</DialogTitle>
-                      </DialogHeader>
-                      <div className="flex gap-2">
-                        <Input placeholder="editat tarefa "></Input>
-                        <Button>Editar</Button>
-                      </div>
-                  </DialogContent>
-                </Dialog>
+
+                  <Editar></Editar>
+                
                   <Trash size={16} className="cursor-pointer"></Trash>
                 </div >
                 
